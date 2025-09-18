@@ -1,0 +1,153 @@
+# 📋 Backlog do Projeto
+
+## HU01 - Buscar livros
+- **Status:** Implementado
+- **Descrição:** Usuário pode buscar livros digitando título. Integração com API pública.
+- **Próximos passos:** Melhorar desempenho e feedback de busca.
+
+## HU02 - Visualizar detalhes do livro
+- **Status:** Implementado
+- **Descrição:** Ao clicar no livro, exibir detalhes em página separada.
+- **Próximos passos:** Adicionar mais informações, como avaliações e disponibilidade.
+
+## HU03 - Login mockado e estante separada por usuário
+- **Status:** Em progresso
+- **Descrição:** Sistema de autenticação simples (mockado) com estante individual.
+- **Próximos passos:** Finalizar fluxo de logout e persistência de sessão.
+
+## HU04 - Interface responsiva para mobile
+- **Status:** Implementado
+- **Descrição:** Layout adaptável para diferentes tamanhos de tela.
+- **Próximos passos:** Ajustar espaçamentos e usabilidade em telas pequenas.
+
+## HU05 - Feedback visual
+- **Status:** Implementado
+- **Descrição:** Mensagens de carregamento, erro e sucesso.
+- **Próximos passos:** Melhorar design e transições.
+
+## HU06 - Atualização reativa
+- **Status:** Em progresso
+- **Descrição:** Estante atualiza automaticamente após adição ou remoção de livros.
+- **Próximos passos:** Implementar otimização para evitar recarregamentos desnecessários.
+
+
+Att: 04/09/2025
+
+Histórias de Usuário Implementadas
+HU01 - Buscar livros
+
+Status: Concluído 
+
+Como usuário, quero buscar livros por título, autor ou palavra-chave para encontrar obras do meu interesse
+HU02 - Visualizar detalhes do livro
+
+Status: Concluído 
+
+Como usuário, quero visualizar detalhes dos livros para obter mais informações antes de decidir salvá-los
+HU03 - Login mockado e estante separada por usuário
+
+Status: Concluído 
+
+Como usuário, quero fazer login em uma conta mockada para ter uma estante pessoal de livros
+HU04 - Interface responsiva para mobile
+
+Status: Concluído 
+
+Como usuário mobile, quero uma interface responsiva para acessar o sistema de qualquer dispositivo
+HU05 - Feedback visual
+
+Status: Concluído 
+
+Como usuário, quero receber feedback visual das minhas ações para entender o status das operações
+HU06 - Atualização reativa
+
+Status: Concluído 
+
+Como usuário, quero que minha estante se atualize automaticamente para ver as mudanças imediatamente
+HU07 - Navegação por gestures
+
+Status: Concluído 
+
+Como usuário mobile, quero navegar por gestures para melhor experiência touch
+HU08 - Menu mobile responsivo
+
+Status: Concluído 
+
+Como usuário mobile, quero um menu hamburger para acessar facilmente a navegação
+HU09 - Adicionar/remover livros da estante
+
+Status: Concluído 
+
+Como usuário, quero adicionar e remover livros da minha estante para gerenciar minha coleção
+HU10 - Testes automatizados
+
+Status: Concluído 
+
+Como desenvolvedor, quero testes automatizados para garantir a qualidade do código
+HU11 - Botão de voltar para Home
+
+Status: Concluído 
+
+Como usuário, quero um botão de voltar para a Home em todas as páginas para facilitar a navegação
+Novas Funcionalidades Implementadas
+
+    Botão "Voltar para Home" em todas as páginas
+
+    Página de login com credenciais de teste visíveis
+
+    Navegação por swipe gestures em todas as páginas
+
+    Menu hamburger para dispositivos móveis
+
+Histórias de Usuário Para Futuras Implementações
+HU12 - Sistema de favoritos
+
+Prioridade: Alta
+Como usuário, quero favoritar livros para organizar melhor minha estante
+HU13 - Busca avançada com filtros
+
+Prioridade: Alta
+Como usuário, quero filtrar buscas por categoria, data de publicação e idioma
+HU14 - Compartilhamento de livros
+
+Prioridade: Média
+Como usuário, quero compartilhar livros nas redes sociais para recomendar aos amigos
+HU15 - Modo escuro
+
+Prioridade: Média
+Como usuário, quero um modo escuro para usar o app à noite sem cansar a vista
+HU16 - Leitura de previews
+
+Prioridade: Alta
+Como usuário, quero ler previews de livros diretamente no app para decidir se quero salvá-los
+HU17 - Sincronização com nuvem
+
+Prioridade: Baixa
+Como usuário, quero que minha estante sincronize com a nuvem para acessar de qualquer dispositivo
+HU18 - Recomendações personalizadas
+
+Prioridade: Média
+Como usuário, quero receber recomendações baseadas nos livros da minha estante
+HU19 - Listas de leitura
+
+Prioridade: Média
+Como usuário, quero criar listas temáticas para organizar meus livros
+HU20 - Sistema de avaliações
+
+Prioridade: Baixa
+Como usuário, quero avaliar livros e ver avaliações de outros usuários
+Tarefas Técnicas Pendentes
+
+    Otimização de performance para grandes listas
+
+    Melhor tratamento de erros da API
+
+Melhorias de UX/UI Planejadas
+
+    Animações e transições suaves
+
+    Confirmações para ações destrutivas
+
+    Melhor feedback visual para gestures
+
+
